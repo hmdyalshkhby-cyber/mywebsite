@@ -3,7 +3,7 @@ const platformData = {
         {
             "id": 1,
             "key": "section1",
-            "title": "أساسيات اللغة الإنجليزية",
+            "title": "أساسيات1 اللغة الإنجليزية",
             "icon": "fa-graduation-cap",
             "description": "بناء قاعدة متينة من القواعد والمفردات الأساسية للانطلاق في تعلم اللغة الإنجليزية.",
             "lectures": [
